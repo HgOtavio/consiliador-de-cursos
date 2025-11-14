@@ -41,8 +41,8 @@ export default function Students() {
               <td>{s.email}</td>
               <td>{s.classroom}</td>
               <td>
-                <button onClick={() => setEditing(s)}>✏️ Edit</button>
-                <button onClick={() => handleDelete(s.id)}>🗑️ Delete</button>
+                <button onClick={() => setEditing(s)}> Edit</button>
+                <button onClick={() => handleDelete(s.id)}> Delete</button>
               </td>
             </tr>
           ))}
